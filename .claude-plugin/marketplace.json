@@ -1,0 +1,16 @@
+{
+  "name": "ryoma-vrchat-skills",
+  "owner": {
+    "name": "YabusameRyoma"
+  },
+  "metadata": {
+    "description": "VRChatワールド制作向けのClaudeスキル"
+  },
+  "plugins": [
+    {
+      "name": "vrchat-house-builder",
+      "source": "./plugins/vrchat-house-builder",
+      "description": "Blender MCPを使って、VRChatワールド向けの家・建築の3Dモデルを作る・直すときの設計ルールと確認手順"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "vrchat-house-builder",
+  "version": "1.0.0",
+  "description": "Blender MCPを使って、VRChatワールド向けの家・建築の3Dモデルを作る・直すときの設計ルールと確認手順",
+  "author": {
+    "name": "YabusameRyoma"
+  }
+}
