@@ -13,6 +13,7 @@
 | [vrchat-dimension-and-comfort](plugins/vrchat-dimension-and-comfort/README.md) | VRChatの住宅・建築ワールドの寸法と居心地を設計・検証するときのルールと確認手順 |
 | [vrchat-asset-and-shader-selector](plugins/vrchat-asset-and-shader-selector/README.md) | VRChatワールドで使うアセット・シェーダー・最適化ツールを選ぶときの基準と確認手順 |
 | [vrchat-release-checklist](plugins/vrchat-release-checklist/README.md) | VRChatワールドのテストから公開前の最終確認までの確認手順 |
+| [vrchat-world-ui-design](plugins/vrchat-world-ui-design/README.md) | VRChatワールド内の操作盤や案内パネルを設計するときのルールと確認手順 |
 
 ## 入れ方
 
@@ -34,6 +35,7 @@
 /plugin install vrchat-dimension-and-comfort@ryoma-vrchat-skills
 /plugin install vrchat-asset-and-shader-selector@ryoma-vrchat-skills
 /plugin install vrchat-release-checklist@ryoma-vrchat-skills
+/plugin install vrchat-world-ui-design@ryoma-vrchat-skills
 ```
 
 ### .skill ファイルを使う
