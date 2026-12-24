@@ -37,6 +37,11 @@
       "name": "vrchat-asset-and-shader-selector",
       "source": "./plugins/vrchat-asset-and-shader-selector",
       "description": "VRChatワールド制作で使うBOOTH・Unity Asset Storeのアセット、シェーダー、最適化ツールを選ぶときの基準と確認手順"
+    },
+    {
+      "name": "vrchat-release-checklist",
+      "source": "./plugins/vrchat-release-checklist",
+      "description": "VRChatワールドのテスト・アップロード・PC/Quest対応・公開前の最終確認をするときの確認手順"
     }
   ]
 }
