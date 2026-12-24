@@ -27,6 +27,11 @@
       "name": "vrchat-udon-debug-and-perf",
       "source": "./plugins/vrchat-udon-debug-and-perf",
       "description": "VRChatワールドのギミック導入・UdonSharpのデバッグ・軽量化・テストを進めるときのルールと確認手順"
+    },
+    {
+      "name": "vrchat-dimension-and-comfort",
+      "source": "./plugins/vrchat-dimension-and-comfort",
+      "description": "VRChatの住宅・建築ワールド向けに、VRでの体感スケール・寸法・動線・身長変動への配慮を設計・検証するときのルールと確認手順"
     }
   ]
 }
