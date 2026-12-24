@@ -27,9 +27,11 @@ Claudeに、VRChatワールド向けの家をBlenderで作ってもらうため�
 /plugin install vrchat-house-builder@ryoma-vrchat-skills
 ```
 
-### ファイルだけ使う
+### .skill ファイルを使う
 
-`plugins/vrchat-house-builder/skills/vrchat-house-builder` フォルダを、`~/.claude/skills/` にコピーします。
+[最新のリリース](https://github.com/YabusameR/vrchat-house-builder/releases/latest)から `vrchat-house-builder.skill` をダウンロードして、Claudeのスキル設定画面からアップロードします。
+
+中身はzipです。展開してできる `vrchat-house-builder` フォルダを `~/.claude/skills/` に置けば、Claude Codeでも使えます。
 
 ## 使い方
 
@@ -44,6 +46,13 @@ Claudeに、VRChatワールド向けの家をBlenderで作ってもらうため�
 - 作業の前に、シーンのバックアップを取ってください。
 - 3Dモデルやテクスチャは入っていません。素材を使うときは、それぞれの利用規約を確認してください。
 - VRChat、Blender、Unity、Anthropicの公式のものではありません。
+
+## 新しい版の出し方
+
+1. `plugins/vrchat-house-builder/.claude-plugin/plugin.json` の `version` を上げて、`main` に入れる
+2. 同じ番号のタグを付けて上げる（例: `git tag v1.0.1` のあと `git push origin v1.0.1`）
+
+GitHub Actionsが `.skill` を作って、リリースに置きます。番号が合わないときは止まります。
 
 ## ライセンス
 
