@@ -1,0 +1,8 @@
+{
+  "name": "avatar-reference-and-topology",
+  "version": "1.0.0",
+  "description": "VRChat・VRM向けアバターの三面図・ポーズ・素体・トポロジー・面数配分を、作り始める前に設計するときのルールと確認手順",
+  "author": {
+    "name": "YabusameRyoma"
+  }
+}

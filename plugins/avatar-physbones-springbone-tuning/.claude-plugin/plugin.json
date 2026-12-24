@@ -1,0 +1,8 @@
+{
+  "name": "avatar-physbones-springbone-tuning",
+  "version": "1.0.0",
+  "description": "VRChatのPhysBonesとVRMのSpringBoneの揺れものを、設計・調整・軽量化・変換するときのルールと確認手順",
+  "author": {
+    "name": "YabusameRyoma"
+  }
+}

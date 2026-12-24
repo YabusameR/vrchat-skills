@@ -1,0 +1,8 @@
+{
+  "name": "vrchat-avatar-blender-guide",
+  "version": "1.0.0",
+  "description": "Blender MCPを使って、VRChat向けアバターの3Dモデルを作る・直す・検査する・軽くするときの設計ルールと確認手順",
+  "author": {
+    "name": "YabusameRyoma"
+  }
+}

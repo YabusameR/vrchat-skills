@@ -1,0 +1,8 @@
+{
+  "name": "cel-shader-vrm-handoff",
+  "version": "1.0.0",
+  "description": "アバターをBlenderからUnityへ渡す・VRMへ変換するときの、輪郭線・陰影・透過・表情の準備と確認手順",
+  "author": {
+    "name": "YabusameRyoma"
+  }
+}

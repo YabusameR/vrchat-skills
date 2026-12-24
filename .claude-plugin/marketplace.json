@@ -47,6 +47,31 @@
       "name": "vrchat-world-ui-design",
       "source": "./plugins/vrchat-world-ui-design",
       "description": "VRChatワールド内の操作盤や案内パネルを、SF風の見た目とVRでの読みやすさを両立させて設計するときのルールと確認手順"
+    },
+    {
+      "name": "avatar-reference-and-topology",
+      "source": "./plugins/avatar-reference-and-topology",
+      "description": "VRChat・VRM向けアバターの三面図・ポーズ・素体・トポロジー・面数配分を、作り始める前に設計するときのルールと確認手順"
+    },
+    {
+      "name": "vrchat-avatar-blender-guide",
+      "source": "./plugins/vrchat-avatar-blender-guide",
+      "description": "Blender MCPを使って、VRChat向けアバターの3Dモデルを作る・直す・検査する・軽くするときの設計ルールと確認手順"
+    },
+    {
+      "name": "avatar-physbones-springbone-tuning",
+      "source": "./plugins/avatar-physbones-springbone-tuning",
+      "description": "VRChatのPhysBonesとVRMのSpringBoneの揺れものを、設計・調整・軽量化・変換するときのルールと確認手順"
+    },
+    {
+      "name": "cel-shader-vrm-handoff",
+      "source": "./plugins/cel-shader-vrm-handoff",
+      "description": "アバターをBlenderからUnityへ渡す・VRMへ変換するときの、輪郭線・陰影・透過・表情の準備と確認手順"
+    },
+    {
+      "name": "blender-mcp-workflow-safety",
+      "source": "./plugins/blender-mcp-workflow-safety",
+      "description": "Blender MCPやBlender CLIでシーンを操作するときに、データの消失と意図しない変更を防ぐための手順"
     }
   ]
 }

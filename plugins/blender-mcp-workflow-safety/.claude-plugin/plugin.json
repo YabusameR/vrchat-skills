@@ -1,0 +1,8 @@
+{
+  "name": "blender-mcp-workflow-safety",
+  "version": "1.0.0",
+  "description": "Blender MCPやBlender CLIでシーンを操作するときに、データの消失と意図しない変更を防ぐための手順",
+  "author": {
+    "name": "YabusameRyoma"
+  }
+}
