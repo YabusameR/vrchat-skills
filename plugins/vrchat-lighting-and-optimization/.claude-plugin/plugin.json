@@ -1,0 +1,8 @@
+{
+  "name": "vrchat-lighting-and-optimization",
+  "version": "1.0.0",
+  "description": "VRChatワールドのライトベイク・プローブ配置・Occlusion Culling・容量と描画負荷の最適化を設計・診断するときのルールと確認手順",
+  "author": {
+    "name": "YabusameRyoma"
+  }
+}

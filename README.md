@@ -7,6 +7,7 @@
 | スキル | できること |
 |---|---|
 | [vrchat-house-builder](plugins/vrchat-house-builder/README.md) | VRChatワールド向けの家をBlenderで作る・直すときの設計ルールと確認手順 |
+| [vrchat-lighting-and-optimization](plugins/vrchat-lighting-and-optimization/README.md) | VRChatワールドのライトベイクと最適化を設計・診断するときのルールと確認手順 |
 
 ## 入れ方
 
@@ -22,6 +23,7 @@
 
 ```
 /plugin install vrchat-house-builder@ryoma-vrchat-skills
+/plugin install vrchat-lighting-and-optimization@ryoma-vrchat-skills
 ```
 
 ### .skill ファイルを使う

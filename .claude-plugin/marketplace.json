@@ -12,6 +12,11 @@
       "name": "vrchat-house-builder",
       "source": "./plugins/vrchat-house-builder",
       "description": "Blender MCPを使って、VRChatワールド向けの家・建築の3Dモデルを作る・直すときの設計ルールと確認手順"
+    },
+    {
+      "name": "vrchat-lighting-and-optimization",
+      "source": "./plugins/vrchat-lighting-and-optimization",
+      "description": "VRChatワールドのライトベイク・プローブ配置・Occlusion Culling・容量と描画負荷の最適化を設計・診断するときのルールと確認手順"
     }
   ]
 }
