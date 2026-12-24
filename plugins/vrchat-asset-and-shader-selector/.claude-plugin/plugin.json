@@ -1,6 +1,6 @@
 {
   "name": "vrchat-asset-and-shader-selector",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "VRChatワールド制作で使うBOOTH・Unity Asset Storeのアセット、シェーダー、最適化ツールを選ぶときの基準と確認手順",
   "author": {
     "name": "YabusameRyoma"
