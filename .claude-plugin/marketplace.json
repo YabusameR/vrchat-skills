@@ -17,6 +17,11 @@
       "name": "vrchat-lighting-and-optimization",
       "source": "./plugins/vrchat-lighting-and-optimization",
       "description": "VRChatワールドのライトベイク・プローブ配置・Occlusion Culling・容量と描画負荷の最適化を設計・診断するときのルールと確認手順"
+    },
+    {
+      "name": "vrchat-level-design-layout",
+      "source": "./plugins/vrchat-level-design-layout",
+      "description": "VRChatの住宅・建築ワールド向けに、間取り・動線・視線誘導・空間の緩急を設計・レビューするときのルールと確認手順"
     }
   ]
 }

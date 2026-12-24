@@ -8,6 +8,7 @@
 |---|---|
 | [vrchat-house-builder](plugins/vrchat-house-builder/README.md) | VRChatワールド向けの家をBlenderで作る・直すときの設計ルールと確認手順 |
 | [vrchat-lighting-and-optimization](plugins/vrchat-lighting-and-optimization/README.md) | VRChatワールドのライトベイクと最適化を設計・診断するときのルールと確認手順 |
+| [vrchat-level-design-layout](plugins/vrchat-level-design-layout/README.md) | VRChatの住宅・建築ワールドの間取りと動線を設計・レビューするときのルールと確認手順 |
 
 ## 入れ方
 
@@ -24,6 +25,7 @@
 ```
 /plugin install vrchat-house-builder@ryoma-vrchat-skills
 /plugin install vrchat-lighting-and-optimization@ryoma-vrchat-skills
+/plugin install vrchat-level-design-layout@ryoma-vrchat-skills
 ```
 
 ### .skill ファイルを使う
