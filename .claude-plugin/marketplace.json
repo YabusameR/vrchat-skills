@@ -22,6 +22,11 @@
       "name": "vrchat-level-design-layout",
       "source": "./plugins/vrchat-level-design-layout",
       "description": "VRChatの住宅・建築ワールド向けに、間取り・動線・視線誘導・空間の緩急を設計・レビューするときのルールと確認手順"
+    },
+    {
+      "name": "vrchat-udon-debug-and-perf",
+      "source": "./plugins/vrchat-udon-debug-and-perf",
+      "description": "VRChatワールドのギミック導入・UdonSharpのデバッグ・軽量化・テストを進めるときのルールと確認手順"
     }
   ]
 }

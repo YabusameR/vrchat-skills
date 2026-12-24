@@ -1,0 +1,8 @@
+{
+  "name": "vrchat-udon-debug-and-perf",
+  "version": "1.0.0",
+  "description": "VRChatワールドのギミック導入・UdonSharpのデバッグ・軽量化・テストを進めるときのルールと確認手順",
+  "author": {
+    "name": "YabusameRyoma"
+  }
+}
