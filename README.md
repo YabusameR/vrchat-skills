@@ -1,58 +1,46 @@
-# vrchat-house-builder
+# vrchat-skills
 
-Claudeに、VRChatワールド向けの家をBlenderで作ってもらうためのスキルです。
+りょうまが作った、VRChat制作向けのClaudeスキル集です。
 
-間取り図からの立体化、玄関・窓・階段などの作り込み、Unityにある家の作り直しを頼んだときに、Claudeがこのルールと確認手順に沿って作業します。
+## スキル一覧
 
-## できること
-
-- 階・部屋・役割ごとにオブジェクトを分け、ドアなど動く物は別にする
-- 面取り、法線、重なった面、UVをチェックリストで確認する
-- Unityで向きや大きさがずれにくい設定でFBXを書き出す
-- Static設定、当たり判定、歩行チェックまで確認する
-- 試作して前後の写真を見せ、OKをもらってから保存する
-
-## 必要なもの
-
-- Claude Code、またはスキルが使えるClaude
-- Blenderと、Blenderに接続するMCP
-- UnityとVRChat SDK（Worlds）。Unityへの配置までClaudeに任せるなら、Unityに接続するMCPも必要です
+| スキル | できること |
+|---|---|
+| [vrchat-house-builder](plugins/vrchat-house-builder/README.md) | VRChatワールド向けの家をBlenderで作る・直すときの設計ルールと確認手順 |
 
 ## 入れ方
 
 ### Claude Code
 
+最初に1回だけ、このスキル集を登録します。
+
 ```
-/plugin marketplace add YabusameR/vrchat-house-builder
+/plugin marketplace add YabusameR/vrchat-skills
+```
+
+使いたいスキルを入れます。
+
+```
 /plugin install vrchat-house-builder@ryoma-vrchat-skills
 ```
 
 ### .skill ファイルを使う
 
-[最新のリリース](https://github.com/YabusameR/vrchat-house-builder/releases/latest)から `vrchat-house-builder.skill` をダウンロードして、Claudeのスキル設定画面からアップロードします。
+[最新のリリース](https://github.com/YabusameR/vrchat-skills/releases/latest)から、使いたい `.skill` をダウンロードして、Claudeのスキル設定画面からアップロードします。
 
-中身はzipです。展開してできる `vrchat-house-builder` フォルダを `~/.claude/skills/` に置けば、Claude Codeでも使えます。
+中身はzipです。展開してできるフォルダを `~/.claude/skills/` に置けば、Claude Codeでも使えます。
 
-## 使い方
+## スキルの足し方
 
-ふつうに頼むだけで使われます。
-
-> この間取り図をもとに、VRChat用の家をBlenderで作って
-
-> Unityにある家の玄関を、Blenderできれいに作り直して
-
-## 注意
-
-- 作業の前に、シーンのバックアップを取ってください。
-- 3Dモデルやテクスチャは入っていません。素材を使うときは、それぞれの利用規約を確認してください。
-- VRChat、Blender、Unity、Anthropicの公式のものではありません。
+1. `plugins/<スキル名>/.claude-plugin/plugin.json` と `plugins/<スキル名>/skills/<スキル名>/SKILL.md` を作る
+2. `.claude-plugin/marketplace.json` の `plugins` と、上の一覧に足す
 
 ## 新しい版の出し方
 
-1. `plugins/vrchat-house-builder/.claude-plugin/plugin.json` の `version` を上げて、`main` に入れる
-2. 同じ番号のタグを付けて上げる（例: `git tag v1.0.1` のあと `git push origin v1.0.1`）
+1. 変えたスキルの `plugin.json` と、`.claude-plugin/marketplace.json` の `version` を上げて、`main` に入れる
+2. `marketplace.json` と同じ番号のタグを付けて上げる（例: `git tag v1.1.0` のあと `git push origin v1.1.0`）
 
-GitHub Actionsが `.skill` を作って、リリースに置きます。番号が合わないときは止まります。
+GitHub Actionsが全部のスキルを `.skill` にして、リリースに置きます。番号が合わないときは止まります。
 
 ## ライセンス
 

@@ -4,7 +4,8 @@
     "name": "YabusameRyoma"
   },
   "metadata": {
-    "description": "VRChatワールド制作向けのClaudeスキル"
+    "description": "VRChat制作向けのClaudeスキル集",
+    "version": "1.0.0"
   },
   "plugins": [
     {

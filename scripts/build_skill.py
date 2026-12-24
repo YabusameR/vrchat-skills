@@ -1,7 +1,7 @@
 """plugins/*/skills/* を検査して、dist/<スキル名>.skill（中身はzip）を作る。
 
 使い方: python scripts/build_skill.py [タグ名]
-タグ名（例 v1.0.0）を渡すと、plugin.json の version と一致するかも確かめる。
+タグ名（例 v1.0.0）を渡すと、marketplace.json の version と一致するかも確かめる。
 """
 import json
 import re
@@ -45,10 +45,10 @@ def main():
     if not skills:
         fail("スキルが見つからない")
     if tag:
-        for p in ROOT.glob("plugins/*/.claude-plugin/plugin.json"):
-            version = json.loads(p.read_text(encoding="utf-8")).get("version")
-            if tag != f"v{version}":
-                fail(f"タグ {tag} と plugin.json の version {version} が合わない")
+        market = ROOT / ".claude-plugin" / "marketplace.json"
+        version = json.loads(market.read_text(encoding="utf-8"))["metadata"]["version"]
+        if tag != f"v{version}":
+            fail(f"タグ {tag} と marketplace.json の version {version} が合わない")
     DIST.mkdir(exist_ok=True)
     for skill in skills:
         check(skill)
