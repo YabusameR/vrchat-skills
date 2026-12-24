@@ -72,6 +72,16 @@
       "name": "blender-mcp-workflow-safety",
       "source": "./plugins/blender-mcp-workflow-safety",
       "description": "Blender MCPやBlender CLIでシーンを操作するときに、データの消失と意図しない変更を防ぐための手順"
+    },
+    {
+      "name": "vrchat-accessory-modeling",
+      "source": "./plugins/vrchat-accessory-modeling",
+      "description": "VRChatアバター用アクセサリーをBlenderで作る・直す・検査する・FBXで書き出すときのルールと確認手順"
+    },
+    {
+      "name": "vrchat-accessory-gimmick-setup",
+      "source": "./plugins/vrchat-accessory-gimmick-setup",
+      "description": "VRChatアバターにアクセサリーやギミックをUnityで付けるときの、取り付け・メニュー・動作確認のルールと確認手順"
     }
   ]
 }

@@ -1,0 +1,8 @@
+{
+  "name": "vrchat-accessory-modeling",
+  "version": "1.0.0",
+  "description": "VRChatアバター用アクセサリーをBlenderで作る・直す・検査する・FBXで書き出すときのルールと確認手順",
+  "author": {
+    "name": "YabusameRyoma"
+  }
+}

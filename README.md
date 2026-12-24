@@ -19,6 +19,8 @@
 | [avatar-physbones-springbone-tuning](plugins/avatar-physbones-springbone-tuning/README.md) | 髪やスカートなどの揺れもの（PhysBones・SpringBone）を設計・調整するときのルールと確認手順 |
 | [cel-shader-vrm-handoff](plugins/cel-shader-vrm-handoff/README.md) | アバターをUnityへ渡す・VRMへ変換するときの、見た目と表情の準備と確認手順 |
 | [blender-mcp-workflow-safety](plugins/blender-mcp-workflow-safety/README.md) | Blender MCPやCLIで作業するときに、データの消失と意図しない変更を防ぐ手順 |
+| [vrchat-accessory-modeling](plugins/vrchat-accessory-modeling/README.md) | 指輪や帽子などのアクセサリーをBlenderで作り、FBXで書き出すときのルールと確認手順 |
+| [vrchat-accessory-gimmick-setup](plugins/vrchat-accessory-gimmick-setup/README.md) | アクセサリーやギミックをUnityでアバターに付けるときのルールと確認手順 |
 
 ## 入れ方
 
@@ -46,6 +48,8 @@
 /plugin install avatar-physbones-springbone-tuning@ryoma-vrchat-skills
 /plugin install cel-shader-vrm-handoff@ryoma-vrchat-skills
 /plugin install blender-mcp-workflow-safety@ryoma-vrchat-skills
+/plugin install vrchat-accessory-modeling@ryoma-vrchat-skills
+/plugin install vrchat-accessory-gimmick-setup@ryoma-vrchat-skills
 ```
 
 ### .skill ファイルを使う
