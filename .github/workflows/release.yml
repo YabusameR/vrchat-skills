@@ -30,4 +30,10 @@ jobs:
       - name: リリースに置く
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "$GITHUB_REF_NAME" dist/*.skill --title "$GITHUB_REF_NAME" --generate-notes --verify-tag
+        # GitHubの画面から先にリリースを作った場合は、本文を残して .skill だけ添付する
+        run: |
+          if gh release view "$GITHUB_REF_NAME" > /dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" dist/*.skill --clobber
+          else
+            gh release create "$GITHUB_REF_NAME" dist/*.skill --title "$GITHUB_REF_NAME" --generate-notes --verify-tag
+          fi
